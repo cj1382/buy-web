@@ -47,6 +47,9 @@ npm run preview
 
 项目已内置 `.github/workflows/deploy.yml`，推送到 `main` 分支后会自动构建并发布到 GitHub Pages。
 
+- 线上预览：https://cj1382.github.io/buy-web/
+- 仓库地址：https://github.com/cj1382/buy-web
+
 ### 第 1 步：注册 / 登录 GitHub
 
 打开 https://github.com ，没有账号就点 Sign up 注册，有账号就 Sign in 登录。
@@ -84,7 +87,7 @@ git push -u origin main
 2. 绿色对勾出现后，访问地址：
 
 ```
-https://你的用户名.github.io/仓库名/
+https://cj1382.github.io/buy-web/
 ```
 
 ### 后续更新
